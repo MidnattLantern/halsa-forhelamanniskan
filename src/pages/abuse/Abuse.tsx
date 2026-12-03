@@ -4,7 +4,8 @@ import addictiveSubstancesDataRaw from "@/content/abuse/addictive-substances.jso
 import replacementsDataRaw from "@/content/abuse/replacements.json"
 import type { IAddictiveSubstance, IOverview, IReplacement } from "@/models/abuse"
 import ArticleParagraph from "@/components/articleParagraph/ArticleParagraph"
-// import ArticleCardPage from "@/components/articleCard/articleCardPage/ArticleCardPage"
+import ArticleCardPage from "@/components/articleCard/articleCardPage/ArticleCardPage"
+import ArticleCardPreview from "@/components/articleCard/articleCardPreview/ArticleCardPreview"
 
 function DisplayPage() {
     const overviewData = overviewDataRaw as IOverview[][] // consider rewriting the format as a paragraph
@@ -24,20 +25,7 @@ function DisplayPage() {
             </div>
             <div>
                 {addictiveSubstancesData.map((substance, index) => (
-                    <section key={index}>
-                        <h3>{substance.title}</h3>
-                        <figure>
-                            <img src={substance.photoURL} alt={`Representativ bild för ${substance.title}`} width={300}/>
-                            <figcaption>
-                                <span>Foto av <a href={substance.photoCredit.nameURL} target="_blank">{substance.photoCredit.name}</a></span>
-                                <br/>
-                                <span>Från <a href={substance.photoCredit.sourceURL}>{substance.photoCredit.source}</a></span>
-                            </figcaption>
-                        </figure>
-                        {substance.paragraphs.map((paragraph, index) => (
-                            <ArticleParagraph key={index} content={paragraph}/>
-                        ))}
-                    </section>
+                    <ArticleCardPreview key={index} content={substance} index={index}/>
                 ))}
             </div>
             <div>
@@ -50,14 +38,14 @@ function DisplayPage() {
 }
 
 function Abuse() {
-    // const addictiveSubstancesData = addictiveSubstancesDataRaw as IAddictiveSubstance[]
+    const addictiveSubstancesData = addictiveSubstancesDataRaw as IAddictiveSubstance[]
 
     return (
         <>
             <h2>Missbruk</h2>
             <Routes>
                 <Route index element={<DisplayPage/>}/>
-                {/* <Route path="/:id" element={<ArticleCardPage content={addictiveSubstancesData} returnLinkDestination="/missbruk"/>}/> */}
+                <Route path="/:id" element={<ArticleCardPage content={addictiveSubstancesData} returnLinkDestination="/missbruk"/>}/>
             </Routes>
         </>
     )

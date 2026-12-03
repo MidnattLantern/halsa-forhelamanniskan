@@ -1,12 +1,12 @@
 [
     {
         "title": "Socker",
-        "photoURL": "https://images.unsplash.com/photo-1709651808265-977ed7ef78c6?q=80&w=1738&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+        "photoUrl": "https://images.unsplash.com/photo-1709651808265-977ed7ef78c6?q=80&w=1738&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
         "photoCredit": {
             "name": "Daniel Kraus",
-            "nameURL": "https://unsplash.com/@bovender?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash",
+            "nameUrl": "https://unsplash.com/@bovender?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash",
             "source": "Unsplash",
-            "sourceURL": "https://unsplash.com/photos/a-pile-of-sugar-cubes-sitting-on-top-of-each-other-TXVntZ190Ao?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash"
+            "sourceUrl": "https://unsplash.com/photos/a-pile-of-sugar-cubes-sitting-on-top-of-each-other-TXVntZ190Ao?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash"
         },
         "paragraphs": [
             {
@@ -37,12 +37,12 @@
     },
     {
         "title": "Koffein",
-        "photoURL": "https://images.unsplash.com/photo-1580933073521-dc49ac0d4e6a?q=80&w=1738&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+        "photoUrl": "https://images.unsplash.com/photo-1580933073521-dc49ac0d4e6a?q=80&w=1738&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
         "photoCredit": {
             "name": "Anastasiia Chepinska",
-            "nameURL": "https://unsplash.com/@anastasiiachepinska?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash",
+            "nameUrl": "https://unsplash.com/@anastasiiachepinska?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash",
             "source": "Unsplash",
-            "sourceURL": "https://unsplash.com/photos/brown-coffee-beans-on-brown-wooden-table-lcfH0p6emhw?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash"
+            "sourceUrl": "https://unsplash.com/photos/brown-coffee-beans-on-brown-wooden-table-lcfH0p6emhw?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash"
         },
         "paragraphs": [
             {
@@ -70,12 +70,12 @@
     },
     {
         "title": "Nikotin",
-        "photoURL": "https://images.unsplash.com/photo-1517590727156-5d3efb6ed24e?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+        "photoUrl": "https://images.unsplash.com/photo-1517590727156-5d3efb6ed24e?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
         "photoCredit": {
             "name": "Irina Iriser",
-            "nameURL": "https://unsplash.com/@iriser?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash",
+            "nameUrl": "https://unsplash.com/@iriser?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash",
             "source": "Unsplash",
-            "sourceURL": "https://unsplash.com/photos/person-holding-white-cigarette-stick-Pdty4SxW-2E?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash"
+            "sourceUrl": "https://unsplash.com/photos/person-holding-white-cigarette-stick-Pdty4SxW-2E?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash"
         },
         "paragraphs": [
             "Stark påverkan på hjärt-kärlsystemet",
@@ -85,12 +85,12 @@
     },
     {
         "title": "Alkohol",
-        "photoURL": "https://images.unsplash.com/photo-1615887023544-3a566f29d822?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+        "photoUrl": "https://images.unsplash.com/photo-1615887023544-3a566f29d822?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
         "photoCredit": {
             "name": "Rick Barrett",
-            "nameURL": "https://unsplash.com/@weareambitious?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash",
+            "nameUrl": "https://unsplash.com/@weareambitious?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash",
             "source": "Unsplash",
-            "sourceURL": "https://unsplash.com/photos/clear-drinking-glass-on-white-table-TSkUCyCuVH4?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash"
+            "sourceUrl": "https://unsplash.com/photos/clear-drinking-glass-on-white-table-TSkUCyCuVH4?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash"
         },
         "paragraphs": [
             "Hjärnan krymper redan efter 4 dagars supande",
@@ -99,12 +99,12 @@
     },
     {
         "title": "Mobilberoende",
-        "photoURL": "https://images.unsplash.com/photo-1603145733146-ae562a55031e?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+        "photoUrl": "https://images.unsplash.com/photo-1603145733146-ae562a55031e?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
         "photoCredit": {
             "name": "Nathan Dumlao",
-            "nameURL": "https://unsplash.com/@nate_dumlao?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash",
+            "nameUrl": "https://unsplash.com/@nate_dumlao?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash",
             "source": "Unsplash",
-            "sourceURL": "https://unsplash.com/photos/white-samsung-android-smartphone-on-brown-wooden-table-kLmt1mpGJVg?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash"
+            "sourceUrl": "https://unsplash.com/photos/white-samsung-android-smartphone-on-brown-wooden-table-kLmt1mpGJVg?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash"
         },
         "paragraphs": [
             "Ett enkelt mobilberoendetest är att stänga av mobilen, och se vad som händer",
@@ -120,12 +120,12 @@
     },
     {
         "title": "Mat",
-        "photoURL": "https://images.unsplash.com/photo-1517434324-1db605ff03c7?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+        "photoUrl": "https://images.unsplash.com/photo-1517434324-1db605ff03c7?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
         "photoCredit": {
             "name": "Ashley Green",
-            "nameURL": "https://unsplash.com/@amgee88?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash",
+            "nameUrl": "https://unsplash.com/@amgee88?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash",
             "source": "Unsplash",
-            "sourceURL": "https://unsplash.com/photos/burgers-and-fries-inside-box-UbTUTDRqj-o?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash"
+            "sourceUrl": "https://unsplash.com/photos/burgers-and-fries-inside-box-UbTUTDRqj-o?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash"
         },
         "paragraphs": [
             "Dopamin utsöndras när vi äter mat, så den härliga känslan kan motverka vårt välbefinnande. Dåliga kostvanor, övervikt och fetma påverkar oss väldigt negativt, och leder till livsstilssjukdomar",

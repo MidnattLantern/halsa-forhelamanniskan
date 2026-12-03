@@ -1,3 +1,5 @@
+import type { IArticleParagraph } from "./article-paragraph"
+
 type IPhotoCredit = {
     name: string,
     nameUrl: string,
@@ -9,5 +11,5 @@ export type IArticleCardContent = {
     title: string,
     photoUrl: string,
     photoCredit: IPhotoCredit,
-    paragraphs: string [] // consider turning this into the univerally common/ formatted paragraph
+    paragraphs: IArticleParagraph[]
 }

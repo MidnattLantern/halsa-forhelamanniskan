@@ -1,3 +1,4 @@
+import { type IArticleParagraph } from "@/models/article-paragraph"
 
 type IUrl = {
     type: "url",
@@ -13,18 +14,18 @@ type IUListFormat = {
 
 type IPhotoCredit = {
     name: string,
-    nameURL: string,
+    nameUrl: string,
     source: string,
-    sourceURL: string
+    sourceUrl: string
 }
 
 export type IOverview = string | IUListFormat | IUrl
 
 export type IAddictiveSubstance = {
     title: string,
-    photoURL: string,
+    photoUrl: string,
     photoCredit: IPhotoCredit,
-    paragraphs: string[] | IUListFormat[] | IUrl[]
+    paragraphs: IArticleParagraph[]
 }
 
 export type IReplacement = string | IUListFormat | IUrl

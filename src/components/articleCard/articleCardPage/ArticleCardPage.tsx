@@ -1,6 +1,7 @@
 import Styles from "./ArticleCardPage.module.scss"
 import { NavLink, useParams } from "react-router"
 import type { IArticleCardContent } from "@/models/article-card"
+import ArticleParagraph from "@/components/articleParagraph/ArticleParagraph"
 
 function ArticleCardPage({
     content,
@@ -28,7 +29,7 @@ function ArticleCardPage({
                 </figure>
                 <ul>
                     {articleItem.paragraphs.map((paragraph, index) => (
-                        <li key={index}>{paragraph}</li>
+                        <ArticleParagraph key={index} content={paragraph} />
                     ))}
                 </ul>
             </article>
