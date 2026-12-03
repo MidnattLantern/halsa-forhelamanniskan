@@ -4,6 +4,7 @@ import addictiveSubstancesDataRaw from "@/content/abuse/addictive-substances.jso
 import replacementsDataRaw from "@/content/abuse/replacements.json"
 import type { IAddictiveSubstance, IOverview, IReplacement } from "@/models/abuse"
 import ArticleParagraph from "@/components/articleParagraph/ArticleParagraph"
+// import ArticleCardPage from "@/components/articleCard/articleCardPage/ArticleCardPage"
 
 function DisplayPage() {
     const overviewData = overviewDataRaw as IOverview[][] // consider rewriting the format as a paragraph
@@ -12,7 +13,6 @@ function DisplayPage() {
 
     return (
         <>
-            <h2>Missbruk</h2>
             <div>
                 {overviewData.map((overviewsection, index) => (
                     <div key={index}>
@@ -50,11 +50,16 @@ function DisplayPage() {
 }
 
 function Abuse() {
+    // const addictiveSubstancesData = addictiveSubstancesDataRaw as IAddictiveSubstance[]
 
     return (
-        <Routes>
-            <Route index element={<DisplayPage/>}/>
-        </Routes>
+        <>
+            <h2>Missbruk</h2>
+            <Routes>
+                <Route index element={<DisplayPage/>}/>
+                {/* <Route path="/:id" element={<ArticleCardPage content={addictiveSubstancesData} returnLinkDestination="/missbruk"/>}/> */}
+            </Routes>
+        </>
     )
 }
 
