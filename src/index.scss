@@ -4,6 +4,7 @@
 	padding: 0;
 
 	--c-surface: #fff;
+	--c-body: #000;
 	--c-primary: #255760;
 
 	--f-serif: "Merriweather", serif;
@@ -28,21 +29,13 @@ main {
 	border-top-right-radius: 5px;
 }
 
-// nav {
-// 	background-color: var(--c-primary);
-
-// 	a {
-// 		color: var(--c-surface);
-// 	}
-// }
-
 h1, h2, h3, h4, h5, h6 {
 	font-family: var(--f-serif);
 	color: var(--c-primary);
 	text-transform: uppercase;
 }
 
-span, p, a, li, strong {
+span, p, a, li, strong, caption, td {
 	font-family: var(--f-sans);
 }
 

@@ -14,6 +14,16 @@ function ArticleCardPage({
     const articleItem = content[Number(params.id)] as IArticleCardContent
     window.scrollTo(0, 0)
 
+    if (!articleItem) {
+        return (
+            <div className={Styles.error}>
+                <h3>Inget innehåll hittades</h3>
+                <p>Det verkar som att artikeln du försöker nå inte finns. Kontrollera att du har angett rätt adress.</p>
+                {returnLinkDestination && <NavLink to={returnLinkDestination}>Tillbaka</NavLink>}
+            </div>
+        )
+    }
+
     return (
         <>
         {returnLinkDestination && <NavLink to={returnLinkDestination}>Tillbaka</NavLink>}
