@@ -3,9 +3,12 @@
 	margin: 0;
 	padding: 0;
 
-	--c-surface: #fff;
-	--c-body: #000;
-	--c-primary: #255760;
+	--c-surface: #eae3dc;
+	--c-surface-accent: #e3d7bc;
+	--c-surface-pure: #fff;
+	--c-body: #191e1f;
+	--c-primary: #25604f;
+	--c-secondary: #4c5c77;
 
 	--f-serif: "Merriweather", serif;
 	--f-sans: "Montserrat", sans-serif;
@@ -29,10 +32,16 @@ main {
 	border-top-right-radius: 5px;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1, h1 > a,
+h2,
+h3,
+h4,
+h5,
+h6 {
 	font-family: var(--f-serif);
 	color: var(--c-primary);
 	text-transform: uppercase;
+	text-shadow: 0 3px 2px rgba(0,0,0,0.2);
 }
 
 span, p, a, li, strong, caption, td {

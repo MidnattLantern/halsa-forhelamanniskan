@@ -23,14 +23,14 @@ function NavBar({
 }) {
 
     if (asHeader) return (
-        <nav className={Styles.container}>
+        <nav className={Styles.asHeaderContainer}>
             <h1><NavLink to="/">Hälsa för hela människan</NavLink></h1>
             <NavLinks/>
         </nav>
     )
 
     return (
-        <div>
+        <div className={Styles.asGenericContainer}>
             <NavLinks/>
         </div>
     )

@@ -30,7 +30,7 @@ function DisplayPage() {
 
             <section>
                 <h3>Recept</h3>
-                {herbRecipesData.map((herbRecipe, index) => ( // todo: create a universal recipe component
+                {herbRecipesData.map((herbRecipe, index) => (
                     <div key={index}>
                         <h4>{herbRecipe.title}</h4>
                         <ul>
@@ -43,6 +43,7 @@ function DisplayPage() {
                                 <li key={index}>{instruction}</li>
                             ))}
                         </ul>
+
                     </div>
                 ))}
             </section>
@@ -50,12 +51,6 @@ function DisplayPage() {
             <section>
                 <h3>Flora</h3>
                 {floraData.map((flora, index) => (
-                    // <div key={index}>
-                    //     <h4>{flora.heading}</h4>
-                    //     {flora.contents.map((content, index) => (
-                    //         <p key={index}>{content}</p>
-                    //     ))}
-                    // </div>
                     <ArticleParagraph key={index} content={flora}/>
                 ))}
             </section>

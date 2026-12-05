@@ -1,4 +1,38 @@
-.container {
+.asHeaderContainer {
     display: flex;
     flex-direction: column;
+    background-color: var(--c-body);
+    padding: 1rem;
+    gap: 1rem;
+
+    nav {
+        display: flex;
+        justify-content: center;
+    }
+
+    ul {
+        display: flex;
+        flex-direction: column;
+    }
+
+    a {
+        color: var(--c-surface);
+    }
+
+    h1 > a {
+        text-decoration: none;
+    }
+}
+
+.asGenericContainer {
+
+}
+
+@media screen and (min-width: 1024px) {
+    .asHeaderContainer {
+        ul {
+            flex-direction: row;
+            justify-content: space-around;
+        }
+    }
 }
