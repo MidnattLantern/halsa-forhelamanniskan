@@ -16,7 +16,9 @@
 	--f-serif: "Merriweather", serif;
 	--f-sans: "Montserrat", sans-serif;
 
-	--l-header-height: 370px;
+	// --l-header-height: 370px;
+	--l-header-height: 0px;
+	--l-pillify: 100vmax;
 }
 
 body {
@@ -28,18 +30,10 @@ body {
 	min-height: 100vh;
 }
 
-header {
-	position: fixed;
-	top: 0;
-	left: 0;
-	right: 0;
-	height: var(--l-header-height);
-}
-
 main {
 	width: 100vw;
 	height: 100%;
-	margin-top: calc(var(--l-header-height) + 10px);
+	margin-top: var(--l-header-height);
 	padding: 5px;
 	background: var(--c-surface);
 	border-top-left-radius: 5px;

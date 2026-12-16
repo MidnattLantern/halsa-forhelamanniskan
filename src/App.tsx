@@ -22,9 +22,7 @@ function App() {
 
 	return (
 		<>
-			<header>
-				<NavBar asHeader={true}/>
-			</header>
+			<NavBar asHeader={true}/>
 			<main>
 				<Routes>
 					<Route index element={<DisplayLandingPage/>}/>

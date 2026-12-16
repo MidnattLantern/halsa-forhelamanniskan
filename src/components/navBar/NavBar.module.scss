@@ -1,15 +1,48 @@
+@keyframes nav-slide-in {
+    from {left: -100vw;}
+    to {left: 0;}
+}
+
+@keyframes nav-slide-out {
+    from {left: 0;}
+    to {left: -100vw;}
+}
+
 .asHeaderContainer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
     display: flex;
-    flex-direction: column;
-    background-color: var(--c-body-transparent);
-    padding: 1rem;
-    gap: 1rem;
-    height: 100%;
-    backdrop-filter: blur(100px);
+    flex-direction: column-reverse;
+    z-index: 1;
 
     nav {
         display: flex;
+        flex-direction: column;
+        position: relative;
+        background-color: var(--c-body-transparent);
+        padding: 1rem;
+        gap: 1rem;
+        width: calc(100% - 10px);
+        border-top-right-radius: 25px;
+        border-bottom-right-radius: 25px;
+        backdrop-filter: blur(100px);
         justify-content: center;
+        align-items: center;
+        pointer-events: all;
+        transition: all 0.5s ease;
+    }
+
+    .navIsHidden {
+        left: -100vw;
+        animation: nav-slide-out 0.5s;
+    }
+
+    .navIsVisible {
+        left: 0;
+        animation: nav-slide-in 0.5s;
     }
 
     ul {
@@ -23,6 +56,8 @@
         text-shadow: 0 3px 2px var(--c-body);
         text-decoration: none;
         font-weight: 600;
+        display: flex;
+
         &:hover,
         &:focus {
             color: var(--c-surface);
@@ -45,15 +80,72 @@
     }
 }
 
-.asGenericContainer {
+.asHeaderContainerNoEvents {
+    pointer-events: none;
+}
 
+.toggleNavBarButton {
+    display: flex;
+    justify-content: baseline;
+    width: 150px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 0;
+    border-top-right-radius: var(--l-pillify);
+    border-bottom-right-radius: var(--l-pillify);
+    pointer-events: all;
+    border: 2px solid var(--c-primary-light);
+    border-left: none;
+    background-color: var(--c-body-transparent);
+    backdrop-filter: blur(100px);
+    transition: all 0.5s ease;
+    z-index: 2;
+
+    span {
+        color: var(--c-primary-light);
+        font-family: var(--f-serif);
+        text-transform: uppercase;
+        font-weight: 600;
+        font-size: 1.2rem;
+        text-shadow: 0 2px 2px var(--c-body);
+    }
+}
+
+.toggleNavBarButtonExpanded {
+    width: calc(100% - 10px);
+    transition: all 0.5s ease;
 }
 
 @media screen and (min-width: 1280px) {
     .asHeaderContainer {
+        flex-direction: column;
+
+        nav {
+            border-radius: 0;
+            width: 100%;
+        }
+
         ul {
             flex-direction: row;
             justify-content: space-around;
         }
+
+        .navIsHidden {
+            left: 0;
+            animation: nav-slide-in 0.5s;
+        }
+
+        .navIsVisible {
+            left: 0;
+            animation: nav-slide-in 0.5s;
+        }
+    }
+
+    .toggleNavBarButton {
+        pointer-events: none;
+        visibility: hidden;
+        position: absolute;
+        z-index: 0;
     }
 }

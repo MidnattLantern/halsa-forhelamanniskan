@@ -1,3 +1,4 @@
+import { useState } from "react"
 import Styles from "./NavBar.module.scss"
 import { NavLink } from "react-router"
 
@@ -21,12 +22,27 @@ function NavBar({
 } : {
     asHeader? : boolean
 }) {
+    const [asHeaderExpanded, setAsHeaderExpanded] = useState<boolean>(false)
+
+    function handleToggleShowNavBar() {
+        setAsHeaderExpanded(!asHeaderExpanded)
+    }
+
+    function handleHideNavBar() {
+        setAsHeaderExpanded(false)
+        // document.getElementById("navBarTabDestination")?.focus() // Specify element to focus for better UX for a11y
+    }
 
     if (asHeader) return (
-        <nav className={Styles.asHeaderContainer}>
-            <h1><NavLink to="/">Hälsa för hela människan</NavLink></h1>
-            <NavLinks/>
-        </nav>
+        <header className={`${Styles.asHeaderContainer} ${!asHeaderExpanded ? Styles.asHeaderContainerNoEvents : undefined}`} onClick={asHeaderExpanded ? handleHideNavBar : undefined}>
+            <button onClick={handleToggleShowNavBar} className={`${Styles.toggleNavBarButton} ${asHeaderExpanded ? Styles.toggleNavBarButtonExpanded : ""}`}>
+                <span>Hälsa</span>
+            </button>
+            <nav className={asHeaderExpanded ? Styles.navIsVisible : Styles.navIsHidden}>
+                <h1><NavLink to="/">Hälsa</NavLink></h1>
+                <NavLinks/>
+            </nav>
+        </header>
     )
 
     return (
