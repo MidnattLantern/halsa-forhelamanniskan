@@ -112,6 +112,11 @@ Each page now has its own component function checking whether a string is a comm
 ### uListContent as a standalone generation
 Currently uListContent is strictly an array of strings, when they could be repurposed as stand slone content, enabling nested generations.
 
+### navBarTabDestination at main isn't optimal
+By a11y standards, a focusable element should have anything interactive or meaningful. Currently after selecting a destination on the navbar, the user is focusing on the `<main>` element. This introduces a meaningless element keyboard users have to tab through.
+
+This could be resolved with some sort of smart element detector that automatically assigns that meaningful element as the tab-destination after picking a destination via the nav-bar.
+
 ## Deployment
 This project use the gh-pages node package, this allow manual deployment, meaning developers can push changes and wait for releases when the code is stable and ready for publicity. The package.json file contian the script "deploy" which compile the code for the branch "gh-pages". The branch "gh-pages" is automatically created when running the script for the first time.
 
@@ -121,6 +126,6 @@ npm run deploy
 ```
 
 ## Acknowledgements
-- Google Fonts
+- Google Fonts: https://fonts.google.com/specimen/Merriweather
 - Unsplash
 - Landing page image: https://unsplash.com/photos/red-and-white-flower-field-under-white-clouds-and-blue-sky-during-daytime-GDtK_T_lrEI

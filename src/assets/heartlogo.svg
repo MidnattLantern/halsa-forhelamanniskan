@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 1182 1141" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,-705.314961,-1393.334144)">
+        <g id="heartlogo" transform="matrix(1.104159,0,0,1.472212,-73.4649,-638.810808)">
+            <path d="M1240.157,1513.258C1352.756,1352.805 1577.952,1352.805 1690.552,1433.031C1803.154,1513.258 1803.154,1673.711 1690.552,1834.163C1611.732,1954.503 1409.055,2074.843 1240.157,2155.069C1071.26,2074.843 868.583,1954.503 789.764,1834.163C677.165,1673.711 677.165,1513.258 789.764,1433.031C902.363,1352.805 1127.559,1352.805 1240.157,1513.258Z"/>
+        </g>
+    </g>
+</svg>

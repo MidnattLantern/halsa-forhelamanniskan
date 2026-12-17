@@ -2,6 +2,7 @@ import { useState } from "react"
 import Styles from "./NavBar.module.scss"
 import { NavLink } from "react-router"
 import RoundArrow from "@/assets/round-arrow.svg?react"
+import Textlogo from "@/assets/textlogo.svg?react"
 
 function NavLinks() {
     return <ul>
@@ -31,13 +32,14 @@ function NavBar({
 
     function handleHideNavBar() {
         setAsHeaderExpanded(false)
-        // document.getElementById("navBarTabDestination")?.focus() // Specify element to focus for better UX for a11y
+        document.getElementById("navBarTabDestination")?.focus() // Specify element to focus for better UX for a11y
     }
 
     if (asHeader) return (
         <header className={`${Styles.asHeaderContainer} ${!asHeaderExpanded ? Styles.asHeaderContainerNoEvents : undefined}`} onClick={asHeaderExpanded ? handleHideNavBar : undefined}>
             <button onClick={handleToggleShowNavBar} className={`${Styles.toggleNavBarButton} ${asHeaderExpanded ? Styles.toggleNavBarButtonExpanded : ""}`}>
-                <span>Hälsa</span>
+                <span className={Styles.logoA11y}>Hälsa</span>
+                <Textlogo className={Styles.expandButtonLogo}/>
                 <RoundArrow className={`${Styles.roundArrow} ${asHeaderExpanded ? Styles.roundArrowIsExpanded : undefined}`}/>
             </button>
             <nav className={asHeaderExpanded ? Styles.navIsVisible : Styles.navIsHidden}>

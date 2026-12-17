@@ -23,7 +23,7 @@ function App() {
 	return (
 		<>
 			<NavBar asHeader={true}/>
-			<main>
+			<main tabIndex={0} id="navBarTabDestination"> {/* a destination is needed for navigating with phone view navbar */}
 				<Routes>
 					<Route index element={<DisplayLandingPage/>}/>
 					<Route path='/atta-halsonycklar/*' element={<EightHealthKeys/>}/>

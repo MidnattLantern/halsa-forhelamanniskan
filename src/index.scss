@@ -33,7 +33,7 @@ body {
 main {
 	width: 100vw;
 	height: 100%;
-	margin-top: var(--l-header-height);
+	margin-top: calc(var(--l-header-height) + 15px);
 	padding: 5px;
 	background: var(--c-surface);
 	border-top-left-radius: 5px;
