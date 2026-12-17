@@ -40,6 +40,7 @@
         animation: nav-slide-out 0.5s;
     }
 
+    nav:focus-within,
     .navIsVisible {
         left: 0;
         animation: nav-slide-in 0.5s;
@@ -86,7 +87,8 @@
 
 .toggleNavBarButton {
     display: flex;
-    justify-content: baseline;
+    justify-content: space-between;
+    align-items: center;
     width: 150px;
     margin-top: 10px;
     margin-bottom: 10px;
@@ -110,11 +112,22 @@
         font-size: 1.2rem;
         text-shadow: 0 2px 2px var(--c-body);
     }
+
+    .roundArrow {
+        width: 2.5rem;
+        height: auto;
+        fill: var(--c-primary-light);
+        transition: all 0.5s ease;
+    }
 }
 
 .toggleNavBarButtonExpanded {
     width: calc(100% - 10px);
     transition: all 0.5s ease;
+}
+
+.roundArrowIsExpanded {
+    transform: rotate(180deg);
 }
 
 @media screen and (min-width: 1280px) {

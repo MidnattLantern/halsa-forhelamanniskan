@@ -1,6 +1,7 @@
 import { useState } from "react"
 import Styles from "./NavBar.module.scss"
 import { NavLink } from "react-router"
+import RoundArrow from "@/assets/round-arrow.svg?react"
 
 function NavLinks() {
     return <ul>
@@ -37,6 +38,7 @@ function NavBar({
         <header className={`${Styles.asHeaderContainer} ${!asHeaderExpanded ? Styles.asHeaderContainerNoEvents : undefined}`} onClick={asHeaderExpanded ? handleHideNavBar : undefined}>
             <button onClick={handleToggleShowNavBar} className={`${Styles.toggleNavBarButton} ${asHeaderExpanded ? Styles.toggleNavBarButtonExpanded : ""}`}>
                 <span>Hälsa</span>
+                <RoundArrow className={`${Styles.roundArrow} ${asHeaderExpanded ? Styles.roundArrowIsExpanded : undefined}`}/>
             </button>
             <nav className={asHeaderExpanded ? Styles.navIsVisible : Styles.navIsHidden}>
                 <h1><NavLink to="/">Hälsa</NavLink></h1>

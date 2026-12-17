@@ -84,6 +84,22 @@ A common format of storing text content is as an array for a "paragraph" object.
 ]
 ```
 
+### SVG support "svgr"
+Making SVG assets compatible with React for Vite.
+
+To use, make a named import and end the path with `?react`, then place the SVG as a custom react element:
+```tsx
+import MySvg from '*/path/to/my-svg.svg?react'
+
+function MyComponent() {
+  return (
+    <MySvg/>
+  )
+}
+```
+
+NOTE: If you intend to style vectors with stylesheets, you won't be able to use modular stylesheets.
+
 ## Technical debt & better ideas
 Compromises and flaws are documented even without intention to handle them. Also including ideas for improvements, their abscence doesn't question the code quality.
 
