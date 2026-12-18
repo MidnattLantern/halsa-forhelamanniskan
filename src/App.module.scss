@@ -1,0 +1,29 @@
+.banner {
+    position: relative;
+    h2 {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 1rem;
+        padding: 0.5rem;
+        text-align: center;
+        color: var(--c-surface);
+        background-color: var(--c-body-transparent);
+        font-size: 2rem;
+        font-style: bold;
+        text-shadow: 0 0 10px var(--c-body);
+    }
+
+    img {
+        width: 100%;
+        object-fit: cover;
+    }
+}
+
+@media screen and (min-width: 768px) {
+    .banner {
+        img {
+            height: 500px;
+        }
+    }
+}
