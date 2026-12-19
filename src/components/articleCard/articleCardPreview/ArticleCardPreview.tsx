@@ -20,18 +20,23 @@ function ArticleCardPreview({
     index: number
 }) {
     return (
-        <section className={Styles.container}>
-            <h3>{content.title}</h3>
-            <figure>
-                <img src={content.photoUrl} alt={`Representativ bild för ${content.title}`} width={300}/>
-                <figcaption>
-                    <span>Foto av <a href={content.photoCredit.nameUrl} target="_blank">{content.photoCredit.name}</a></span>
-                    <br/>
-                    <span>Från <a href={content.photoCredit.sourceUrl} target="_blank">{content.photoCredit.source}</a></span>
-                </figcaption>
-            </figure>
-            <NavLink to={String(index)}>Läs mer</NavLink>
-        </section>
+        <div className={Styles.container}>
+            <div className={Styles.articleCardContainer}>
+                <img className={Styles.photoAsBackground} src={content.photoUrl} alt={`Dekorativ bakgrundsbild för ${content.title}`} width={300}/>
+                <section>
+                    <h3>{content.title}</h3>
+                    <figure>
+                        <img src={content.photoUrl} alt={`Representativ bild för ${content.title}`} width={300}/>
+                        <figcaption>
+                            <span>Foto av <a href={content.photoCredit.nameUrl} target="_blank">{content.photoCredit.name}</a></span>
+                            <br/>
+                            <span>Från <a href={content.photoCredit.sourceUrl} target="_blank">{content.photoCredit.source}</a></span>
+                        </figcaption>
+                    </figure>
+                    <NavLink to={String(index)} className={Styles.readMoreLink}><span>Läs mer</span></NavLink>
+                </section>
+            </div>
+        </div>
     )
 }
 
