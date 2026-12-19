@@ -1,0 +1,22 @@
+.container {
+    height: 100%;
+
+    h4 {
+        color: var(--c-surface);
+        font-family: var(--f-sans);
+        margin: 0.5rem;
+    }
+
+    ul {
+        display: flex;
+        flex-direction: column;
+        margin: 0.5rem;
+        gap: 0.5rem;
+    }
+
+    li {
+        color: var(--c-surface);
+        list-style: disc;
+        margin-left: 1rem;
+    }
+}

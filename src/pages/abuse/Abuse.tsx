@@ -1,3 +1,4 @@
+import Styles from "./Abuse.module.scss"
 import { Route, Routes } from "react-router"
 import overviewDataRaw from "@/content/abuse/overview.json"
 import addictiveSubstancesDataRaw from "@/content/abuse/addictive-substances.json"
@@ -23,7 +24,7 @@ function DisplayPage() {
                     </div>
                 ))}
             </div>
-            <div>
+            <div className={Styles.articlesContainer}>
                 {addictiveSubstancesData.map((substance, index) => (
                     <ArticleCardPreview key={index} content={substance} index={index}/>
                 ))}

@@ -81,12 +81,16 @@
         box-shadow: 0 2px 2px var(--c-body);
     }
 
-    &:hover {
+    &:hover,
+    &:focus {
+        border: 2px solid var(--c-surface-transparent);
+
         span {
             color: var(--c-surface);
             border-color: var(--c-surface);
         }
     }
+
     &:active {
         transform: translate(0, 2px);
     }

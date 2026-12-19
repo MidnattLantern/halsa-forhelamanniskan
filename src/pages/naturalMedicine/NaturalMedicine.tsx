@@ -20,7 +20,7 @@ function DisplayPage() {
                         {section.effectsSection?.map((content, index) => (
                             <ArticleParagraph key={index} content={content}/>
                         ))}
-                        <RecipeCard ingredients={section.recipeSection} instructions={section.recipeInstructionsSection}/>
+                        {section.recipeSection && <RecipeCard ingredients={section.recipeSection} instructions={section.recipeInstructionsSection}/>}
                         {section.treatmentInstructionsSection?.map((content, index) => (
                             <ArticleParagraph key={index} content={content}/>
                         ))}

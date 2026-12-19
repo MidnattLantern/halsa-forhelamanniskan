@@ -1,5 +1,27 @@
 .container {
-    border: 1px solid var(--c-body);
+    border: 1px solid var(--c-surface);
     padding: 1rem;
-    gap: 1rem;
+
+    caption {
+        color: var(--c-surface);
+        font-size: 1.2rem;
+        font-weight: 600;
+        text-align: left;
+
+        &::after {
+            content: ":";
+        }
+    }
+
+    td {
+        color: var(--c-surface);
+        padding: 1.5rem;
+        padding-top: 0.2rem;
+        padding-bottom: 0.2rem;
+    }
+
+    thead td {
+        text-decoration: underline;
+        font-weight: 600;
+    }
 }
