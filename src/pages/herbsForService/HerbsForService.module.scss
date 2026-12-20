@@ -1,0 +1,38 @@
+.container {
+    margin-top: 10px;
+
+    & > section {
+        border-top: 1px solid var(--c-body-transparent);
+        padding: 10px;
+        padding-left: 0;
+        padding-right: 0;
+    }
+}
+
+.floraSection {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    details:nth-child(3n + 1) {
+        margin-bottom: 1rem;
+    }
+
+    summary {
+        color: var(--c-secondary);
+        font-family: var(--f-sans);
+        font-weight: 600;
+        cursor: pointer;
+
+        &:focus,
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+
+    ul {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
