@@ -4,7 +4,7 @@ import overviewDataRaw from "@/content/herbsForService/overview.json"
 import classificationDataRaw from "@/content/herbsForService/classification.json"
 import herbRecipesDataRaw from "@/content/herbsForService/herb-recipes.json"
 import floraDataRaw from "@/content/herbsForService/flora.json"
-import type { IClassification, IRecipe, IOverview } from "@/models/herbs-for-service"
+import type { IRecipe, IOverview } from "@/models/herbs-for-service"
 import ArticleParagraph from "@/components/articleParagraph/ArticleParagraph"
 
 type IFloraData = {
@@ -13,9 +13,15 @@ type IFloraData = {
     uListContent: string[]
 }
 
+type IClassificationData = {
+    type: "uList",
+    uListHeading: string,
+    uListContent: string[]
+}
+
 function DisplayPage() {
     const overviewData = overviewDataRaw as IOverview[]
-    const classificationData = classificationDataRaw as IClassification[]
+    const classificationData = classificationDataRaw as IClassificationData[]
     const herbRecipesData = herbRecipesDataRaw as IRecipe[]
     const floraData = floraDataRaw as IFloraData[]
 
@@ -29,10 +35,18 @@ function DisplayPage() {
                     ))}
                 </section>
 
-                <section>
+                <section className={Styles.classificationSection}>
                     <h3>Klassificering av örter efter användningsområde</h3>
                     {classificationData.map((classification, index) => (
-                        <ArticleParagraph key={index} content={classification}/>
+                        <details key={index}>
+                            <summary>{classification.uListHeading}</summary>
+                            <ul>
+                                {classification.uListContent.map((classification, index) => (
+                                    <li key={index}>{classification}</li>
+                                ))}
+                            </ul>
+                        </details>
+                        // <ArticleParagraph key={index} content={classification}/>
                     ))}
                 </section>
 
