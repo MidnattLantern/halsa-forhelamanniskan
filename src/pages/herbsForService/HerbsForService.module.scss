@@ -7,6 +7,29 @@
         padding-left: 0;
         padding-right: 0;
     }
+
+    h3 {
+        font-family: var(--f-sans);
+    }
+
+    h4 {
+        color: var(--c-body);
+        font-weight: 500;
+        font-size: 1rem;
+        margin-top: 1rem;
+    }
+}
+
+.recipeSection {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.recipeCard {
+    & > h4 {
+        font-family: var(--f-sans);
+    }
 }
 
 .floraSection,

@@ -50,23 +50,12 @@ function DisplayPage() {
                     ))}
                 </section>
 
-                <section>
+                <section className={Styles.recipeSection}>
                     <h3>Recept</h3>
                     {herbRecipesData.map((herbRecipe, index) => (
-                        <div key={index}>
+                        <div className={Styles.recipeCard} key={index}>
                             <h4>{herbRecipe.name}</h4>
-                            {/* <ul>
-                                {herbRecipe.ingredients.map((ingredient, index) => (
-                                    <li key={index}>{ingredient}</li>
-                                ))}
-                            </ul>
-                            <ul>
-                                {herbRecipe.instructions.map((instruction, index) => (
-                                    <li key={index}>{instruction}</li>
-                                ))}
-                            </ul> */}
                             <RecipeCard ingredients={herbRecipe.recipeSection} instructions={herbRecipe.recipeInstructionsSection}/>
-
                         </div>
                     ))}
                 </section>
