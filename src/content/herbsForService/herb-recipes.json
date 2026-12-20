@@ -1,30 +1,63 @@
 [
     {
-        "title": "Ogräspesto",
-        "ingredients": [
-            "1 dl solroskärnor",
-            "3 dl hackad späd kirskål",
-            "1 dl hackad späd brännässla",
-            "Näringsjäst",
-            "Himalajasalt",
-            "Olivolja"
+        "name": "Ogräspesto",
+        "recipeSection": [
+            {
+                "item": "solroskärnor",
+                "volume": "1 dl"
+            },
+            {
+                "item": "hackad späd kirskål",
+                "volume": "3 dl"
+            },
+            {
+                "item": "hackad späd brännässla",
+                "volume": "1 dl"
+            },
+            {
+                "item": "Näringsjäst",
+                "volume": "…"
+            },
+            {
+                "item": "Himalajasalt",
+                "volume": "…"
+            },
+            {
+                "item": "Olivolja",
+                "volume": "…"
+            }
         ],
-        "instructions": [
+        "recipeInstructionsSection": [
             "Mixa solroskärnor och ogräs, var för sig",
             "Rör i näringsjäst och olivolja till en bra konsistens",
             "Smaka av med himalajasalt"
         ]
     },
     {
-        "title": "Stekta maskrosknoppar",
-        "ingredients": [
-            "Späda maskrosknoppar",
-            "Vitlök",
-            "Himalajasalt",
-            "Näringsjäst",
-            "Kokosolja — neutral smak"
+        "name": "Stekta maskrosknoppar",
+        "recipeSection": [
+            {
+                "item": "Späda maskrosknoppar",
+                "volume": "…"
+            },
+            {
+                "item": "Vitlök",
+                "volume": "…"
+            },
+            {
+                "item": "Himalajasalt",
+                "volume": "…"
+            },
+            {
+                "item": "Näringsjäst",
+                "volume": "…"
+            },
+                    {
+                "item": "Kokosolja — neutral smak",
+                "volume": "…"
+            }
         ],
-        "instructions": [
+        "recipeInstructionsSection": [
             "Ta bort stjälken från maskrosknoppen — för att slippa besk smak",
             "Stek maskrosknopparna med pressad vitlök i kokosolja",
             "Krydda med salt"

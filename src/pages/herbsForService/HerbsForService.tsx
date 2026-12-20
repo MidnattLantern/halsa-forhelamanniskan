@@ -6,6 +6,7 @@ import herbRecipesDataRaw from "@/content/herbsForService/herb-recipes.json"
 import floraDataRaw from "@/content/herbsForService/flora.json"
 import type { IRecipe, IOverview } from "@/models/herbs-for-service"
 import ArticleParagraph from "@/components/articleParagraph/ArticleParagraph"
+import RecipeCard from "@/components/recipeCard/RecipeCard"
 
 type IFloraData = {
     type: "uList",
@@ -46,7 +47,6 @@ function DisplayPage() {
                                 ))}
                             </ul>
                         </details>
-                        // <ArticleParagraph key={index} content={classification}/>
                     ))}
                 </section>
 
@@ -54,8 +54,8 @@ function DisplayPage() {
                     <h3>Recept</h3>
                     {herbRecipesData.map((herbRecipe, index) => (
                         <div key={index}>
-                            <h4>{herbRecipe.title}</h4>
-                            <ul>
+                            <h4>{herbRecipe.name}</h4>
+                            {/* <ul>
                                 {herbRecipe.ingredients.map((ingredient, index) => (
                                     <li key={index}>{ingredient}</li>
                                 ))}
@@ -64,7 +64,8 @@ function DisplayPage() {
                                 {herbRecipe.instructions.map((instruction, index) => (
                                     <li key={index}>{instruction}</li>
                                 ))}
-                            </ul>
+                            </ul> */}
+                            <RecipeCard ingredients={herbRecipe.recipeSection} instructions={herbRecipe.recipeInstructionsSection}/>
 
                         </div>
                     ))}
