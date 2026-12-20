@@ -9,6 +9,10 @@
         font-family: var(--f-sans);
         font-size: 1.2rem;
         text-transform: none;
+        margin-bottom: 0.5rem;
+        &::after {
+            content: ":";
+        }
     }
 
     ul {
@@ -24,7 +28,8 @@
 }
 
 .url {
-    color: inherit;
+    color: var(--c-primary);
+    font-weight: 500;
 }
 
 .decoratedStrong {
