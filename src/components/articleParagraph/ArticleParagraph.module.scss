@@ -1,0 +1,44 @@
+.common {
+    color: inherit;
+}
+
+.uList {
+    color: inherit;
+
+    h4 {
+        font-family: var(--f-sans);
+        font-size: 1.2rem;
+        text-transform: none;
+    }
+
+    ul {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    li {
+        list-style-type: disc;
+        margin-left: 1rem;
+    }
+}
+
+.url {
+    color: inherit;
+}
+
+.decoratedStrong {
+    color: inherit;
+}
+
+.decoratedStrikethrough {
+    color: inherit;
+}
+
+.decoratedUnderline {
+    color: inherit;
+}
+
+.decoratedItalic {
+    color: inherit;
+}

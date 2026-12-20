@@ -1,3 +1,33 @@
 .container {
-    margin: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    border: 2px solid var(--c-primary);
+    border-radius: 20px;
+
+    h3 {
+        font-size: 1.5rem;
+    }
+}
+
+.effectsInstructionsSection {
+    background-color: var(--c-body-transparent);
+    border-radius: 10px;
+    padding: 1rem;
+    color: var(--c-surface);
+    text-shadow: 0 2px 2px var(--c-body);
+
+    h4 {
+        color: var(--c-surface);
+        &::after {
+            content: ":";
+        }
+    }
 }
