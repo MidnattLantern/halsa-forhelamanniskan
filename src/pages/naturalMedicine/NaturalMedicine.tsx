@@ -15,8 +15,8 @@ function DisplayPage() {
             <div className={Styles.container}>
                 <h2>Förkylning & Naturlig behandling</h2>
                 {naturalMedicineData.map((section, index) => (
-                    <section key={index} className={Styles.card}>
-                        <h3>{section.name}</h3>
+                    <details open={false} key={index}>
+                        <summary>{section.name}</summary>
                         {section.effectsSection && <div className={Styles.effectsInstructionsSection}>
                             {section.effectsSection.map((content, index) => (
                                 <ArticleParagraph key={index} content={content}/>
@@ -29,7 +29,7 @@ function DisplayPage() {
                                 <ArticleParagraph key={index} content={content}/>
                             ))}
                         </div>}
-                    </section>
+                    </details>
                 ))}
             </div>
         </>
