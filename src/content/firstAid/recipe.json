@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Färdigt träkolsförband",
+        "recipeSection": [
+            {
+                "item": "Träkol",
+                "volume": "1 msk"
+            },
+            {
+                "item": "psylliumhusk",
+                "volume": "1 msk"
+            },
+            {
+                "item": "vatten",
+                "volume": "4 msk"
+            }
+        ],
+        "recipeInstructionsSection": [
+            "Blandas i en förslutningsbar plastpåse 12x12 cm",
+            "Lång hållbarhet i kylskåp"
+        ],
+        "treatmentInstructionsSection": [
+            "Klipp till önskad storlek och avlägsna plasten på ena sidan och lägg på bettet"
+        ]
+    }
+]

@@ -1,0 +1,29 @@
+.container {
+
+    details {
+        border: 2px solid var(--c-secondary);
+        padding: 10px;
+    }
+
+    summary {
+        font-family: var(--f-sans);
+        color: var(--c-body);
+        font-weight: 600;
+        font-size: 1.5rem;
+
+        &:hover {
+            text-decoration: underline;
+            cursor: pointer;
+        }
+    }
+}
+
+.treatmentInstructionsSection {
+    p {
+        background-color: var(--c-body-transparent);
+        color: var(--c-surface);
+        border-radius: 10px;
+        padding: 10px;
+        margin-top: 10px;
+    }
+}
