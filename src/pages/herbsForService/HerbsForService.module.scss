@@ -8,6 +8,10 @@
         padding-right: 0;
     }
 
+    & > :first-child {
+        border-top: none;
+    }
+
     h3 {
         font-family: var(--f-sans);
     }

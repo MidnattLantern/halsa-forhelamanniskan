@@ -19,8 +19,8 @@ function DisplayPage() {
     }, [])
 
     return (
-        <>
-            <div>
+        <div className={Styles.displayPageContainer}>
+            <div className={Styles.section}>
                 {overviewData.map((overviewsection, index) => (
                     <div key={index}>
                         {overviewsection.map((subOverview, index) => (
@@ -29,17 +29,17 @@ function DisplayPage() {
                     </div>
                 ))}
             </div>
-            <div className={Styles.articlesContainer}>
+            <div className={`${Styles.articlesContainer} ${Styles.displayPageContainer}`}>
                 {addictiveSubstancesData.map((substance, index) => (
                     <ArticleCardPreview key={index} content={substance} index={index}/>
                 ))}
             </div>
-            <div>
+            <div className={Styles.displayPageContainer}>
                 {replacementsData.map((replacement, index) => (
                     <ArticleParagraph key={index} content={replacement}/>
                 ))}
             </div>
-        </>
+        </div>
     )
 }
 

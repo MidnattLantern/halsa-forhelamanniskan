@@ -14,12 +14,12 @@ function DisplayPage() {
 
     return (
         <>
-            <h2>Om oss</h2>
-            <ul className={Styles.container}>
+            <section className={Styles.container}>
+                <h2>Om oss</h2>
                 {aboutUsData.map((aboutPoint, index) => (
                     <ArticleParagraph key={index} content={aboutPoint}/>
                 ))}
-            </ul>
+            </section>
         </>
     )
 }

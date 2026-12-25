@@ -66,6 +66,10 @@
     flex-direction: column;
     margin: 10px;
     gap: 0.5rem;
+    backdrop-filter: blur(50px);
+    height: fit-content;
+    border-radius: 15px;
+    padding: 5px;
 
     p,
     h4,

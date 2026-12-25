@@ -17,7 +17,7 @@ function DisplayPage() {
             <div className={Styles.container}>
                 <h2>Hälsa för nervsystemet</h2>
                 {nervousSystemData.map((nervousSection, index) => (
-                    <section key={index}>
+                    <section key={index} className={Styles.nervousContainer}>
                         <h3>{nervousSection.heading}</h3>
                         <div key={index} className={Styles.nervousSection}>
                             {nervousSection.textContent.map((content, index) => (

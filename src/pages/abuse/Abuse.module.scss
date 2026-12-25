@@ -1,4 +1,19 @@
- .articlesContainer {
+.displayPageContainer {
+    display: flex;
+    flex-direction: column;
+
+    .displayPageContainer {
+        border-top: 1px solid var(--c-body);
+        margin-top: 10px;
+        padding-top: 10px;
+    }
+
+    // & > :first-child {
+    //     border-top: none;
+    // }
+}
+
+.articlesContainer {
     display: flex;
     flex-direction: column;
     gap: 10px;
