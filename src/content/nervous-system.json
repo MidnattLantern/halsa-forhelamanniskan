@@ -100,11 +100,6 @@
                     "Värk i axlar, nacke eller rygg"
                 ]
             },
-            {
-                "type": "internalUrl",
-                "urlString": "atta-halsonycklar",
-                "friendlyUrlString": "Åtta hälsonycklar hjälper dig att frigöra kroppens läkande processer"
-            },
             "En viktig del av tillfrisknandet är att vilja bli frisk. 2 timmar promenad/utevistelse gör dig gott",
             {
                 "type": "uList",

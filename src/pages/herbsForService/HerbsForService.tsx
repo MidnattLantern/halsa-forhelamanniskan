@@ -41,6 +41,16 @@ function DisplayPage() {
                     ))}
                 </section>
 
+                <section className={Styles.recipeSection}>
+                    <h3>Recept</h3>
+                    {herbRecipesData.map((herbRecipe, index) => (
+                        <div className={Styles.recipeCard} key={index}>
+                            <h4>{herbRecipe.name}</h4>
+                            <RecipeCard ingredients={herbRecipe.recipeSection} instructions={herbRecipe.recipeInstructionsSection}/>
+                        </div>
+                    ))}
+                </section>
+
                 <section className={Styles.classificationSection}>
                     <h3>Klassificering av örter efter användningsområde</h3>
                     {classificationData.map((classification, index) => (
@@ -52,16 +62,6 @@ function DisplayPage() {
                                 ))}
                             </ul>
                         </details>
-                    ))}
-                </section>
-
-                <section className={Styles.recipeSection}>
-                    <h3>Recept</h3>
-                    {herbRecipesData.map((herbRecipe, index) => (
-                        <div className={Styles.recipeCard} key={index}>
-                            <h4>{herbRecipe.name}</h4>
-                            <RecipeCard ingredients={herbRecipe.recipeSection} instructions={herbRecipe.recipeInstructionsSection}/>
-                        </div>
                     ))}
                 </section>
 

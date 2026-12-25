@@ -206,5 +206,12 @@
             "Blanda i citronsaft efter önskad smak",
             "Lägg till extra honung vid behov"
         ]
+    },
+    {
+        "name": "Promenad",
+        "treatmentInstructionsSection": [
+            "Ta en daglig promenad i skogen eller vid en sjöstrand. Njut av luften som är fylld med negativa joner",
+            "Känn gärna marken mot dina bara fötter 15-30 minuter om möjligt"
+        ]
     }
 ]
