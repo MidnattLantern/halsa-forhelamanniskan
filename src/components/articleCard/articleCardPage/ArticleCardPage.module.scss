@@ -93,12 +93,30 @@
     border-radius: var(--l-pillify);
     box-shadow: 0 2px 2px var(--c-body);
 
+    svg {
+        width: 1rem;
+        height: 1rem;
+        margin-right: 0.5rem;
+        fill: var(--c-primary-light);
+        transform: rotateZ(180deg);
+    }
+
     &:focus,
     &:hover {
         color: var(--c-surface);
         border-color: var(--c-surface);
+        svg {
+            fill: var(--c-surface);
+        }
     }
     &:active {
         transform: translate(0, 2px);
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .articleCardContainer {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
     }
 }

@@ -2,6 +2,11 @@ import Styles from "./ArticleCardPage.module.scss"
 import { NavLink, useParams } from "react-router"
 import type { IArticleCardContent } from "@/models/article-card"
 import ArticleParagraph from "@/components/articleParagraph/ArticleParagraph"
+import RoundArrow from "@/assets/round-arrow.svg?react"
+
+function ReturnLink({returnLinkDestination}: {returnLinkDestination: string}) {
+    return <NavLink to={returnLinkDestination} className={Styles.returnLink}><RoundArrow/><span>Tillbaka</span></NavLink>
+}
 
 function ArticleCardPage({
     content,
@@ -19,7 +24,7 @@ function ArticleCardPage({
             <div className={Styles.error}>
                 <h3>Inget innehåll hittades</h3>
                 <p>Det verkar som att artikeln du försöker nå inte finns. Kontrollera att du har angett rätt adress.</p>
-                {returnLinkDestination && <NavLink to={returnLinkDestination} className={Styles.returnLink}><span>Tillbaka</span></NavLink>}
+                {returnLinkDestination && <ReturnLink returnLinkDestination={returnLinkDestination}/>}
             </div>
         )
     }
@@ -27,7 +32,7 @@ function ArticleCardPage({
     return (
         <>
             <article className={Styles.container}>
-                {returnLinkDestination && <NavLink to={returnLinkDestination} className={Styles.returnLink}><span>Tillbaka</span></NavLink>}
+                {returnLinkDestination && <ReturnLink returnLinkDestination={returnLinkDestination}/>}
                 <div className={Styles.articleCardContainer}>
                     <img className={Styles.photoAsBackground} src={articleItem.photoUrl} alt={`Dekorativ bakgrundsbild för ${articleItem.title}`} width={300}/>
                     <section>
@@ -47,7 +52,7 @@ function ArticleCardPage({
                         ))}
                     </div>
                 </div>
-                {returnLinkDestination && <NavLink to={returnLinkDestination} className={Styles.returnLink}><span>Tillbaka</span></NavLink>}
+                {returnLinkDestination && <ReturnLink returnLinkDestination={returnLinkDestination}/>}
             </article>
         </>
     )
