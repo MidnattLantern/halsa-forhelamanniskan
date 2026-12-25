@@ -41,7 +41,7 @@ function App() {
 				</Routes>
 			</main>
 			<footer>
-
+				<p>Kontakta oss: <a href="mailto:info@halsa-forhelamanniskan.se">info@halsa-forhelamanniskan.se</a></p>
 			</footer>
 		</>
 	)

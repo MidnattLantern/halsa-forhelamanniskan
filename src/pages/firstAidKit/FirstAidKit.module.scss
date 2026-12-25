@@ -16,6 +16,20 @@
             cursor: pointer;
         }
     }
+
+    section {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    h3 {
+        margin-top: 10px;
+        padding-top: 10px;
+        border-top: 1px solid var(--c-body);
+        color: var(--c-body);
+        font-family: var(--f-sans);
+    }
 }
 
 .treatmentInstructionsSection {

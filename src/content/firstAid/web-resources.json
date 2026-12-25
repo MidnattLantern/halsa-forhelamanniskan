@@ -1,0 +1,27 @@
+[
+    {
+        "type": "url",
+        "urlString": "https://www.gudssabbat.se/",
+        "friendlyUrlString": "Guds Sabbat"
+    },
+    {
+        "type": "url",
+        "urlString": "https://andenstid.se/",
+        "friendlyUrlString": "Ändens Tid"
+    },
+    {
+        "type": "url",
+        "urlString": "https://www.amazinghealthfacts.org/newstart",
+        "friendlyUrlString": "Amazing Facts — Newstart"
+    },
+    {
+        "type": "url",
+        "urlString": "https://www.youversion.com/bible-app",
+        "friendlyUrlString": "YouVersion"
+    },
+    {
+        "type": "url",
+        "urlString": "https://ministryofhealing.pub/",
+        "friendlyUrlString": "The Ministry of Healing"
+    }
+]
