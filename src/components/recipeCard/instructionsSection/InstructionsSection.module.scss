@@ -1,10 +1,16 @@
 .container {
     height: 100%;
 
-    h4 {
+    h5 {
         color: var(--c-surface);
         font-family: var(--f-sans);
         margin: 0.5rem;
+        font-size: 1.1rem;
+        text-transform: none;
+
+        &::after {
+            content: ":";
+        }
     }
 
     ul {

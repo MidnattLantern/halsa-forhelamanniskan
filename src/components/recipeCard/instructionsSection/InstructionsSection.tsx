@@ -7,7 +7,7 @@ function InstructionsSection({
 }) {
     return (
         <section className={Styles.container}>
-            <h4>Gör så här</h4>
+            <h5>Gör så här</h5>
             <ul>
                 {content.map((instruction, index) => (
                     <li key={index}>{instruction}</li>
