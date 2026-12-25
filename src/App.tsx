@@ -8,6 +8,7 @@ import NaturalMedicine from "./pages/naturalMedicine/NaturalMedicine"
 import NervousSystem from "./pages/nervousSystem/NervousSystem"
 import HerbsForService from "./pages/herbsForService/HerbsForService"
 import FirstAidKit from "./pages/firstAidKit/FirstAidKit"
+import PageNotFound from "./pages/pageNotFound/PageNotFound"
 
 function DisplayLandingPage() {
 	return (
@@ -29,6 +30,7 @@ function App() {
 			<main tabIndex={0} id="navBarTabDestination"> {/* a destination is needed for navigating with phone view navbar */}
 				<Routes>
 					<Route index element={<DisplayLandingPage/>}/>
+					<Route path="*" element={<PageNotFound/>}/>
 					<Route path='/atta-halsonycklar/*' element={<EightHealthKeys/>}/>
 					<Route path='/om-oss/*' element={<AboutUs/>}/>
 					<Route path='/naturlig-behandling/*' element={<NaturalMedicine/>}/>

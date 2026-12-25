@@ -4,6 +4,7 @@ import healthKeyDataRaw from "@/content/health-keys.json"
 import ArticleCardPage from "@/components/articleCard/articleCardPage/ArticleCardPage"
 import ArticleCardPreview from "@/components/articleCard/articleCardPreview/ArticleCardPreview"
 import type { IHealthKey } from "@/models/health-keys"
+import { useEffect } from "react"
 
 function DisplayPage({
     healthKeyData
@@ -22,6 +23,10 @@ function DisplayPage({
 
 function EightHealthKeys() {
     const healthKeyData = healthKeyDataRaw as IHealthKey[]
+
+    useEffect(() => {
+        window.scrollTo(0,0)
+    }, [])
 
     return (
         <>

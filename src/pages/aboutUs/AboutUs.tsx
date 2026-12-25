@@ -3,9 +3,14 @@ import { Route, Routes } from "react-router"
 import aboutUsDataRaw from "@/content/about-us.json"
 import type { IAboutUs } from "@/models/about-us"
 import ArticleParagraph from "@/components/articleParagraph/ArticleParagraph"
+import { useEffect } from "react"
 
 function DisplayPage() {
     const aboutUsData = aboutUsDataRaw as IAboutUs
+
+    useEffect(() => {
+        window.scrollTo(0,0)
+    }, [])
 
     return (
         <>

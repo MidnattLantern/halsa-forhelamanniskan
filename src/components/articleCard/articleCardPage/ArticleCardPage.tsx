@@ -21,7 +21,7 @@ function ArticleCardPage({
 
     if (!articleItem) {
         return (
-            <div className={Styles.error}>
+            <div className={Styles.doesNotExist}>
                 <h3>Inget innehåll hittades</h3>
                 <p>Det verkar som att artikeln du försöker nå inte finns. Kontrollera att du har angett rätt adress.</p>
                 {returnLinkDestination && <ReturnLink returnLinkDestination={returnLinkDestination}/>}

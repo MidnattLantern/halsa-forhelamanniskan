@@ -3,9 +3,14 @@ import { Route, Routes } from "react-router"
 import nervousSystemDataRaw from "@/content/nervous-system.json"
 import type { INervousSystem } from "@/models/nervous.system"
 import ArticleParagraph from "@/components/articleParagraph/ArticleParagraph"
+import { useEffect } from "react"
 
 function DisplayPage() {
     const nervousSystemData = nervousSystemDataRaw as INervousSystem[]
+
+    useEffect(() => {
+        window.scrollTo(0,0)
+    }, [])
 
     return (
         <>

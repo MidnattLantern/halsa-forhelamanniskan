@@ -7,11 +7,16 @@ import type { IAddictiveSubstance, IOverview, IReplacement } from "@/models/abus
 import ArticleParagraph from "@/components/articleParagraph/ArticleParagraph"
 import ArticleCardPage from "@/components/articleCard/articleCardPage/ArticleCardPage"
 import ArticleCardPreview from "@/components/articleCard/articleCardPreview/ArticleCardPreview"
+import { useEffect } from "react"
 
 function DisplayPage() {
     const overviewData = overviewDataRaw as IOverview[][] // consider rewriting the format as a paragraph
     const addictiveSubstancesData = addictiveSubstancesDataRaw as IAddictiveSubstance[]
     const replacementsData = replacementsDataRaw as IReplacement[]
+
+    useEffect(() => {
+        window.scrollTo(0,0)
+    }, [])
 
     return (
         <>

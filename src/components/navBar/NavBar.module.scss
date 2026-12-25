@@ -160,6 +160,20 @@
     white-space: nowrap;
 }
 
+.asGenericContainer {
+
+    a {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        width: 100%;
+        font-size: 1.3rem;
+        margin: 0.5rem;
+        font-weight: 600;
+    }
+}
+
 @media screen and (min-width: 1280px) {
     .asHeaderContainer {
         flex-direction: column;

@@ -5,10 +5,15 @@ import firstAidKitRecipeDataRaw from "@/content/firstAid/recipe.json"
 import ArticleParagraph from "@/components/articleParagraph/ArticleParagraph"
 import type { IFirstAid, IRecipe } from "@/models/first-aid"
 import RecipeCard from "@/components/recipeCard/RecipeCard"
+import { useEffect } from "react"
 
 function DisplayPage() {
     const firstAidKitData = firstAidKitDataRaw as IFirstAid[]
     const firstAidKitRecipeData = firstAidKitRecipeDataRaw as IRecipe[]
+
+    useEffect(() => {
+        window.scrollTo(0,0)
+    }, [])
 
     return (
         <div className={Styles.container}>

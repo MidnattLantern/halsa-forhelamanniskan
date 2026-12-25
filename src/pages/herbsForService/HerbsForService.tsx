@@ -7,6 +7,7 @@ import floraDataRaw from "@/content/herbsForService/flora.json"
 import type { IRecipe, IOverview } from "@/models/herbs-for-service"
 import ArticleParagraph from "@/components/articleParagraph/ArticleParagraph"
 import RecipeCard from "@/components/recipeCard/RecipeCard"
+import { useEffect } from "react"
 
 type IFloraData = {
     type: "uList",
@@ -25,6 +26,10 @@ function DisplayPage() {
     const classificationData = classificationDataRaw as IClassificationData[]
     const herbRecipesData = herbRecipesDataRaw as IRecipe[]
     const floraData = floraDataRaw as IFloraData[]
+
+    useEffect(() => {
+        window.scrollTo(0,0)
+    }, [])
 
     return (
         <>

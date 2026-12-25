@@ -6,9 +6,14 @@ import type {
 } from "@/models/natural-medicine"
 import ArticleParagraph from "@/components/articleParagraph/ArticleParagraph"
 import RecipeCard from "@/components/recipeCard/RecipeCard"
+import { useEffect } from "react"
 
 function DisplayPage() {
     const naturalMedicineData = naturalMedicineDataRaw as INaturalMedicine[]
+
+    useEffect(() => {
+        window.scrollTo(0,0)
+    }, [])
 
     return (
         <>
